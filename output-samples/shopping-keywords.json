@@ -1,0 +1,326 @@
+{
+  "category_id": "50000000",
+  "age_type": "ALL",
+  "sort_type": "KEYWORD_POPULAR",
+  "period_type": "WEEKLY",
+  "result_count": 20,
+  "keywords": [
+    {
+      "rank": 1,
+      "keyword": "안다르",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "STABLE",
+      "rank_fluctuation": 0,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류"
+      ]
+    },
+    {
+      "rank": 2,
+      "keyword": "자라",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "STABLE",
+      "rank_fluctuation": 0,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "아우터"
+      ]
+    },
+    {
+      "rank": 3,
+      "keyword": "유니클로",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "STABLE",
+      "rank_fluctuation": 0,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "아우터"
+      ]
+    },
+    {
+      "rank": 4,
+      "keyword": "탑텐",
+      "sub_title": "남성의류",
+      "tags": [
+        "남성의류"
+      ],
+      "status": "STABLE",
+      "rank_fluctuation": 0,
+      "category_id": "50000169",
+      "category_path": [
+        "패션의류",
+        "남성의류"
+      ]
+    },
+    {
+      "rank": 5,
+      "keyword": "h&m",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "UP",
+      "rank_fluctuation": 1,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "니트"
+      ]
+    },
+    {
+      "rank": 6,
+      "keyword": "마시모두띠",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "DOWN",
+      "rank_fluctuation": -1,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "아우터"
+      ]
+    },
+    {
+      "rank": 7,
+      "keyword": "알로",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "SOAR",
+      "rank_fluctuation": 5,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "티셔츠"
+      ]
+    },
+    {
+      "rank": 8,
+      "keyword": "cos",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "UP",
+      "rank_fluctuation": 1,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "원피스"
+      ]
+    },
+    {
+      "rank": 9,
+      "keyword": "경량패딩",
+      "sub_title": "등산",
+      "tags": [
+        "등산"
+      ],
+      "status": "DOWN",
+      "rank_fluctuation": -1,
+      "category_id": "50000027",
+      "category_path": [
+        "패션의류",
+        "등산",
+        "등산의류"
+      ]
+    },
+    {
+      "rank": 10,
+      "keyword": "몽클레어패딩",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "DOWN",
+      "rank_fluctuation": -3,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "아우터"
+      ]
+    },
+    {
+      "rank": 11,
+      "keyword": "젝시믹스",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "DOWN",
+      "rank_fluctuation": -1,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "점퍼"
+      ]
+    },
+    {
+      "rank": 12,
+      "keyword": "stl",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "DOWN",
+      "rank_fluctuation": -1,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "트레이닝복"
+      ]
+    },
+    {
+      "rank": 13,
+      "keyword": "에르노패딩",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "STABLE",
+      "rank_fluctuation": 0,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "아우터"
+      ]
+    },
+    {
+      "rank": 14,
+      "keyword": "무신사스탠다드",
+      "sub_title": "남성의류",
+      "tags": [
+        "남성의류"
+      ],
+      "status": "STABLE",
+      "rank_fluctuation": 0,
+      "category_id": "50000169",
+      "category_path": [
+        "패션의류",
+        "남성의류",
+        "바지"
+      ]
+    },
+    {
+      "rank": 15,
+      "keyword": "메이블루",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "UP",
+      "rank_fluctuation": 2,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "바지"
+      ]
+    },
+    {
+      "rank": 16,
+      "keyword": "스파오경량패딩",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "DOWN",
+      "rank_fluctuation": -1,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "점퍼"
+      ]
+    },
+    {
+      "rank": 17,
+      "keyword": "데카트론",
+      "sub_title": "남성의류",
+      "tags": [
+        "남성의류"
+      ],
+      "status": "DOWN",
+      "rank_fluctuation": -1,
+      "category_id": "50000169",
+      "category_path": [
+        "패션의류",
+        "남성의류",
+        "아우터"
+      ]
+    },
+    {
+      "rank": 18,
+      "keyword": "캐나다구스",
+      "sub_title": "남성의류",
+      "tags": [
+        "남성의류"
+      ],
+      "status": "STABLE",
+      "rank_fluctuation": 0,
+      "category_id": "50000169",
+      "category_path": [
+        "패션의류",
+        "남성의류",
+        "아우터"
+      ]
+    },
+    {
+      "rank": 19,
+      "keyword": "아르켓",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "UP",
+      "rank_fluctuation": 1,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류",
+        "아우터"
+      ]
+    },
+    {
+      "rank": 20,
+      "keyword": "피그먼트",
+      "sub_title": "여성의류",
+      "tags": [
+        "여성의류"
+      ],
+      "status": "DOWN",
+      "rank_fluctuation": -1,
+      "category_id": "50000167",
+      "category_path": [
+        "패션의류",
+        "여성의류"
+      ]
+    }
+  ]
+}

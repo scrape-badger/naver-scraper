@@ -1,0 +1,49 @@
+{
+  "result_count": 11,
+  "categories": [
+    {
+      "category_id": "50000000",
+      "name": "패션의류 (Fashion Clothing)"
+    },
+    {
+      "category_id": "50000001",
+      "name": "패션잡화 (Fashion Accessories)"
+    },
+    {
+      "category_id": "50000002",
+      "name": "화장품/미용 (Cosmetics/Beauty)"
+    },
+    {
+      "category_id": "50000003",
+      "name": "디지털/가전 (Digital/Appliances)"
+    },
+    {
+      "category_id": "50000004",
+      "name": "가구/인테리어 (Furniture/Interior)"
+    },
+    {
+      "category_id": "50000005",
+      "name": "출산/육아 (Maternity/Baby)"
+    },
+    {
+      "category_id": "50000006",
+      "name": "식품 (Food)"
+    },
+    {
+      "category_id": "50000007",
+      "name": "스포츠/레저 (Sports/Leisure)"
+    },
+    {
+      "category_id": "50000008",
+      "name": "생활/건강 (Living/Health)"
+    },
+    {
+      "category_id": "50000009",
+      "name": "여가/생활편의 (Leisure/Convenience)"
+    },
+    {
+      "category_id": "50000010",
+      "name": "면세점 (Duty Free)"
+    }
+  ]
+}

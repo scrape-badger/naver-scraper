@@ -1,0 +1,15 @@
+// Get place details with the ScrapeBadger Naver Scraper API.
+//
+// Run:  SCRAPEBADGER_API_KEY=your_key node examples/nodejs/place.mjs  (Node.js 18+)
+// Docs: https://docs.scrapebadger.com/api-reference/endpoint/naver/place
+
+const placeId = '1095485680';
+
+const response = await fetch(`https://scrapebadger.com/v1/naver/place/${encodeURIComponent(placeId)}`, {
+  headers: { 'X-API-Key': process.env.SCRAPEBADGER_API_KEY },
+  signal: AbortSignal.timeout(180000),
+});
+if (!response.ok) {
+  throw new Error(`HTTP ${response.status}: ${await response.text()}`);
+}
+console.log(JSON.stringify(await response.json(), null, 2));
