@@ -11,14 +11,14 @@
       "author": "you****",
       "author_id": null,
       "visit_count": 1,
-      "view_count": 0,
-      "origin_type": "Payment",
+      "view_count": 9,
+      "origin_type": "결제내역",
       "visited": "12.1.화",
       "visited_at": "2026-12-01T02:15:30Z",
       "created": "12.1.화",
       "voted_keywords": [
-        "has special menu",
-        "good coffee"
+        "특별한 메뉴가 있어요",
+        "커피가 맛있어요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjEyMDFfMTIy/MDAxNzk2MDkzNjA5NjAw.cVjGh2Q86rcEcR8zxdQI2dq8oRG3iIO45ucMvucX-70g.YQRGpMGi6luJnARsi6KE88J_zRAwQEpZFz5Hm94GglUg.JPEG/63637.jpg?type=w1500_60_sharpen",
@@ -26,7 +26,7 @@
         "https://pup-review-phinf.pstatic.net/MjAyNjEyMDFfMTMx/MDAxNzk2MDkzNjIyODgz.nnG1XNSecmqF9PLQEGoebKH9SqTmnIUco8JGSFcHGW0g.F17qUoA4xh5dXWuAyIO0xKvYMRGyi7VG15ufbXXVoHgg.JPEG/63635.jpg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "NGRnNk41RllkYnhhMk8wK2xla05tcDRmeVlSZCtmVzJObUI1Q3ZVL0gvdC8rL1hJbHYwbThjNGs4dE91TUgzQVVPTFpNTlM5dTl2dzlFNG50SnZJQUdHdW1aa1I2RVIxQklzMmJCL3J3QXpwUGYyNStNRHpnZ0J3bGJOU2pzU1BiQTlUK09UWUJKZ0oycTQ5c1BRbDRTcTBDY0l4S2FFPQ==",
+      "cursor": "QktMMkR6RURYZURKbUpzSjRmd0tCNFE5STZ2bEdmOEsxZndrYWNQOFhZU21oN213MkVrOVFNdmFxUExORFJBNmxuQloveGUzMGtJck55cHlvbjJETTM4QTFFVDVHczFwUzg3UGZIelVHTyt6cWRhMVNseFR4Um9xTEg1WHM0U2xaT1c5TXl4UHFDSnU1QkZSTkdJdFJnSUgvcXFBQ2s4PQ==",
       "created_text": "12.1.화",
       "visited_utc": 1796091330,
       "tags": [],
@@ -79,21 +79,21 @@
       "author": "011102",
       "author_id": null,
       "visit_count": 1,
-      "view_count": 11,
-      "origin_type": "Receipt",
+      "view_count": 23,
+      "origin_type": "영수증",
       "visited": "11.30.월",
       "visited_at": "2026-11-30T05:44:50Z",
       "created": "11.30.월",
       "voted_keywords": [
-        "delicious dessert",
-        "has special menu"
+        "디저트가 맛있어요",
+        "특별한 메뉴가 있어요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMzBfMjkx/MDAxNzk2MDE5MzQxMTQ1.QDvVzRSKqlr0lyIBN8NWgrnSywxW4lbe4J6z812q6ecg.83KyqoWp1c9C4pes82JdcPyWp8AsP228sV8vvvpBl6Ug.JPEG/4043FA78-753F-4857-AD9F-E839C96C2816.jpeg?type=w1500_60_sharpen",
         "https://pup-review-phinf.pstatic.net/MjAyNjExMzBfMjcg/MDAxNzk2MDE5MzQxMTI4.PGdE8nIWI1SMPdXQxHjfGWI10JqmlXyiXZk-24sxZIMg.mHxwAuFg-kTL3efArCcpc4VfeZ3f31dil5LqT1xsB1Yg.JPEG/F511F69C-8F51-4819-9908-4126B636A168.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "blcyOXlocXZEbG9wZTlITWlHMWhPTE4wdEF6cUluWVZHdmJCRWQzY1RETFlSMGRqNG1rSUwzbGoyOTBZYy9NbTlWS3dkSFBwWGRPOHNKZjI5ZVFQUk9kRUV1ZkVGV2ZRZlVnSVFjdFltNE5za1R0Q2V2ZDdIeWJrbDZnUU9sWDkxRFM5M1REZXRZTXl4Q3VKN1o2UzR5dE1BZWZGbklVPQ==",
+      "cursor": "L0dTclpZMmJ4R3hJZmpuSE5Wdi9JSm01WVlpOUJBblozWmNFSkJMaHJnUHRVYUhOenJsRjZLb3BLNXpEUy9vbjNneWxpY25BOGVrWDNjMlY1OURSRWJPYjQ3eVNjcDlaUUhpNHdsbVRkNGtlK2U2VDhpNGZoWDhyV0FyYTlQamRFdXhEQzhkakx5WjhDRXZ2WEhGL21JRVk5VXBBMmFBPQ==",
       "created_text": "11.30.월",
       "visited_utc": 1796017490,
       "tags": [],
@@ -142,17 +142,17 @@
       "author": "10c****",
       "author_id": null,
       "visit_count": 1,
-      "view_count": 16,
-      "origin_type": "Payment",
+      "view_count": 27,
+      "origin_type": "결제내역",
       "visited": "11.30.월",
       "visited_at": "2026-11-30T00:26:04Z",
       "created": "11.30.월",
       "voted_keywords": [
-        "delicious dessert",
-        "good coffee",
-        "has special menu",
-        "nice decor",
-        "good place to take photos"
+        "디저트가 맛있어요",
+        "커피가 맛있어요",
+        "특별한 메뉴가 있어요",
+        "인테리어가 멋져요",
+        "사진이 잘 나와요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMzBfMTcg/MDAxNzk1OTk4NzkzNDU0.TX6IPSTC2fnLcLYVeiSUl9OWyqtZc_ZMDFml7O4Qpvgg.hQ2VDN1LB2uHv2s-U90E9OKdFxtIfmQM95ShSzMbflkg.JPEG/FB4A35DB-88C0-4F04-A247-EAE3154E59C7.jpeg?type=w1500_60_sharpen",
@@ -161,7 +161,7 @@
         "https://pup-review-phinf.pstatic.net/MjAyNjExMzBfMTI0/MDAxNzk1OTk4Nzk1MTM3.mmmScGSOuQj6cSSG3HWFVAMp4hprUnRSREZ7FMSW5Wog.7FCE0KUCQGdOqZtpdATK9CxWVU4GuMMFQH4ejbnzvEYg.JPEG/E6F0A489-BC15-4624-8FEA-5142CAD513DF.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "RXR5YXgrbFRYZ0JBbGtRL01rV2t6VWcvcEdzS2JZaHUvUTFKVE1YU0ppY3dxS1JvR0FxM1I2cDZaRWhhdnU5RWNoQmNFUVlhS3JCNUw0aUhmMXptNUljZUxza3N3TVo4SWVGcmVHaUh5RktuRnZUR0xVT0JsSzhLaHliOUNrbEQ2QkkzbExFSUoyRFN1b1ZZUFYxMFJnVkVETm1OL3A4PQ==",
+      "cursor": "NmtCNTdRb2M2eW1COEhBcjY5RGRSYTFTRXpERnd3NCswREdiNWl4OG1OMjdjY3F4OThUckRxcnQ3RnVwNFNXeThnd0hHOWtldTJtU2JnVXNvWU5LTTZEcVpOa1daaDBJYjFRSmIzTHM2NzI5NHllWFE3NjBPN2ZXNk41bHNOZzB2RnFJd3h6VzY0MXh0QTNRM1V3UWlIMDd4aWRDcFQwPQ==",
       "created_text": "11.30.월",
       "visited_utc": 1795998364,
       "tags": [],
@@ -218,22 +218,22 @@
       "author": "엘리스9194",
       "author_id": null,
       "visit_count": 1,
-      "view_count": 28,
-      "origin_type": "Payment",
+      "view_count": 39,
+      "origin_type": "결제내역",
       "visited": "11.29.일",
       "visited_at": "2026-11-29T07:56:17Z",
       "created": "11.29.일",
       "voted_keywords": [
-        "good coffee",
-        "delicious dessert",
-        "has special menu"
+        "커피가 맛있어요",
+        "디저트가 맛있어요",
+        "특별한 메뉴가 있어요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfMTIz/MDAxNzk1OTQwMDUyNTA4.EPeQphizTrmwvmYo4Rpx638-VzkBK2X6bEF7LSOvbisg.2t-tLSq7o7Y6dn-48kT50eVstSLXZDx38f_j0EkQVTIg.JPEG/IMG_2781.jpeg?type=w1500_60_sharpen",
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfMTY4/MDAxNzk1OTQwMDUyMzA1.1Rf-EfCBhY0uUpgC3Y6W4roLrcYGuztu1tOSzsbXaFMg.wfaXEOJ6oGvwEvCoFgbmxTOfnEP7zhG4PrRTMcqszjEg.JPEG/IMG_2782.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "RWdoTEdwcG1QZ1dLaS84STkvVHRUVnAxRkhQbjJ1ZXZHeXVWRGw3a3ZnK2JjQVBjZHR4OWFHYWd3a092REswWmowbFVvQWgybXo2RmhPRkROSFpMMHBTVEpRMlJrVTd0ZlRUS3RxNUZ1bHIwRC9MTGF3cHpTcmJKSFQxdEVEU2doN1l2emRkVU1QWml1Wk1VdTRuSGdwOHhKR0crTGRVPQ==",
+      "cursor": "TmhuMFpiRFZ4YWswcVUwb1YwYTArWXFCbHMzdi9RMVVZK2hWMElQcllYTGZiMnVMdU9jakE5K1dKRFFVb1hBQ2VPOEVrVXVCWXFtMlpWOWpxcU9wdklVT25Gc1Vyb0pDTy91ODg3T1V2SkpPOXJoMWx2SXpMbkRxRkVNVjRld3ZLMnR2Q2FKTTd3WmIvU1Rpdko5MFFoRExlMFRaSG1vPQ==",
       "created_text": "11.29.일",
       "visited_utc": 1795938977,
       "tags": [],
@@ -282,20 +282,20 @@
       "author": "멋진인생933",
       "author_id": null,
       "visit_count": 1,
-      "view_count": 28,
-      "origin_type": "Receipt",
+      "view_count": 39,
+      "origin_type": "영수증",
       "visited": "11.29.일",
       "visited_at": "2026-11-29T06:56:00Z",
       "created": "11.29.일",
       "voted_keywords": [
-        "good coffee",
-        "delicious dessert"
+        "커피가 맛있어요",
+        "디저트가 맛있어요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfNDkg/MDAxNzk1OTM2NTA2MjU4.JJVRs-6TZf6ApYlFzg_eJFP6geWu8NTn7VDezrE7taYg.sRbdomsmsxhKsChQd3OlqacDmSl5BzZ0LPfjrEqL3d0g.JPEG/04B9EA84-068C-4C51-8EFE-D3CDAD17093D.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "Q0FlL3pzek5mc1N4aXByNHhjOTZ1eUhSV2tRTVBQRFFCYnVjZ0dCZU82QmxhdldUSURmbCtTeCtXSFlIS0gxNnY0Nll6Q1hBeFljZHhidGJWVjVFSjRSRWFDb2V4WnpMdHVPVGV5RStZZ0NvbmZyZzVqWi9acTBuaUN3KzdRT0N0Q1FKS1dBdVR6QlUvdUwyelJZK1BtQWIzOG5maGRBPQ==",
+      "cursor": "SVExZUNQT214U2NwYUhtVnJobjJkSVBXcU1KU3F1MFVHa0JMdzFsWmZtNFprdG80dlZZSVlXNkh1MGk5RDFuY1M1R2s0cytNeDc3a3ZCNUhtMVh5ZHdCTU1MKytUT3pZUXRZZzVZN0F6UDJCc0NaTG1vVXdiUTVmQys2VFl6RmV2aVYxaWszQk54UHpKdTZuWGZMRllPd1NjUS9ScWdrPQ==",
       "created_text": "11.29.일",
       "visited_utc": 1795935360,
       "tags": [],
@@ -340,22 +340,22 @@
       "author": "종종24",
       "author_id": null,
       "visit_count": 1,
-      "view_count": 6,
-      "origin_type": "Receipt",
+      "view_count": 17,
+      "origin_type": "영수증",
       "visited": "11.29.일",
       "visited_at": "2026-11-29T06:25:17Z",
       "created": "11.30.월",
       "voted_keywords": [
-        "good coffee",
-        "delicious dessert",
-        "has special menu",
-        "place is clean"
+        "커피가 맛있어요",
+        "디저트가 맛있어요",
+        "특별한 메뉴가 있어요",
+        "매장이 청결해요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMzBfMTkx/MDAxNzk2MDQ0NTU5OTgy.Idu8RTGfdz1hpaxoQHv0GWmh2F4TElQuNiC5WuHcn9Mg.2g5Boyu1N_djEWQ7g-nzmCCRR5arZg3Xj9o620cuCZkg.JPEG/IMG_2970.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "TUM5RDJoZnljSTBNV0hQWmdiMkZaeVA1YmZzakN4MTV2SERLSlk1dlRmalRvbXovaWkrc2Y3SUUreDBJeENNWHd0STVFaG9GNFo2UmdjVjhjcFE5aW8rU05KMU1VN29Ma0RORlFJOWtnM09Va1M1aDlBeDhHeXEwVlE2LzY3TTdZS0NiSVVUZDZ2MUdndFFpN01PWUtwM2t5bGVhdHg0PQ==",
+      "cursor": "bGpYNDJvZWlDSUdMMVZ4QmZicHRNM1l3ZXU5ZXFHdTlBU0txaHFybS9Rbnkwc1lhK0tpY3JiMEhxanFBK1BWV1BGckwvTDdhcDNZcGFBY29OOEZIRDZLNmsvWDRpZHlIVWNRMkRBbEZKeXJDRm9Gb1lpVkNqQUQwQjJPajZkajhYVE00dmtrREhQWDVDck1NeDg1SzNrM0gxQW0zaTVRPQ==",
       "created_text": "11.30.월",
       "visited_utc": 1795933517,
       "tags": [],
@@ -400,21 +400,21 @@
       "author": "뭐시 꺽정이가",
       "author_id": null,
       "visit_count": 1,
-      "view_count": 28,
-      "origin_type": "Receipt",
+      "view_count": 39,
+      "origin_type": "영수증",
       "visited": "11.29.일",
       "visited_at": "2026-11-29T06:20:37Z",
       "created": "11.29.일",
       "voted_keywords": [
-        "good coffee",
-        "delicious dessert"
+        "커피가 맛있어요",
+        "디저트가 맛있어요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfMjM0/MDAxNzk1OTM0NDAwNTk1.627bO4TgBIE1Oo071Gts_fuJTQ-e7bLI0jDwMcVsyHUg.wOlpm0815DBDFyMrVZ0WNvFgAgJas2bFuT8F9O4P6fYg.JPEG/F7FCF68C-04A1-4873-A9A3-3DD114C8F9DE.jpeg?type=w1500_60_sharpen",
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfMjU5/MDAxNzk1OTM0NDAyNjU4.8UhSOIPBohiCxUvECXly5lW5KCxhYmA8U_69hYTxM7kg.xmHnKPX-kVbmpfSqrA0bACEZLJMMLDUdjrEHMR6XOQEg.JPEG/D5453542-CE46-40CE-BFBA-23EED4BF2B63.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "MUNzcHdaVzk0S1Nqb05lNTlRNWhkdE41Z01FRlp0czFtWjQ4NStPVnBZbnZ0U0ZYU1F2Y1Z0TDZuZHo2QWtGNVpld2lrMWxvWE93YjFPOGRwQTFZc3ZKS0Z5MlFsaXlHUnpWa0FpVCsxV2tFSUNvSWdISm45a0dsK3JhOURCb2gyblRNVTZ4S1l4SG8zeUtzb21TdlRmaGRoUmFCNjFnPQ==",
+      "cursor": "SlF4VVQwWktWVXNLZEdNcTFzQjEyQnJIaEdOMW1pZHpuMlc0Zk9zNDFrUmlHdFUrLzcyVG1HTUZlTjBvS3dBNzRLUW1GUHpnTXU5VEtYTWdVZFVwWlgxa3JyUDg2L2ZqME14SFp3TVBTajhnTTRlTFFwTGJEa2U4NTN6UUpuaitJaTE4VlVndUtCSDB0T3EyTVdneCtjS29WcTNyZGZnPQ==",
       "created_text": "11.29.일",
       "visited_utc": 1795933237,
       "tags": [],
@@ -463,22 +463,22 @@
       "author": "gemini",
       "author_id": null,
       "visit_count": 1,
-      "view_count": 29,
-      "origin_type": "Payment",
+      "view_count": 40,
+      "origin_type": "결제내역",
       "visited": "11.29.일",
       "visited_at": "2026-11-29T06:08:16Z",
       "created": "11.29.일",
       "voted_keywords": [
-        "good coffee",
-        "delicious dessert",
-        "delicious beverage",
-        "nice decor"
+        "커피가 맛있어요",
+        "디저트가 맛있어요",
+        "음료가 맛있어요",
+        "인테리어가 멋져요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfMjkx/MDAxNzk1OTMyOTAyMzkx.8Df0U27iPL_AR3bP1bD6tBiNc_q1iYh4hEQKP0NVfH8g.TNrw21DO-rdvzNNgL_ys7_dfhQHMfmamIIPg1lJrvNMg.JPEG/IMG_6556.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "OW1ON2JaY3BoRTNCcTY4THpsTk5XQTJxMHducXU3MjYyQytGUFBONTh0VzgzdnFoc1ZSOGhLdFBWeUZJcGgySVVVMVZVc2lUdlo3V1JZbUQvb0lHUVNacWVub3FFMldNK0JUVk0zVC9qeTBvTDZoSFV1VlNHWlVHbUl2RWt4SU1xSmJ6b1RKOHZ1UHNVejdpcW14blpvSWVQL3Bta2pRPQ==",
+      "cursor": "RVUyYmo3b2JsK084QWZRREdWaVF1OC85N0EvN1VVMnZoMDhNUElxb1YxalpjeVhhZGpDVFhNYjE1RnhkZ1JQckMwSnBSdk5Gck1ZVk5EMnhVSUo4b2E3RTM0cTFhdkZ5NldzUHA3bEdKN3YvMlRHU3dpekpnTGJVUUVjQ1FxNU5BdW1lWUQ0Mzd5YWdpMTRSN3BUSzVFdVk2RFEybEY0PQ==",
       "created_text": "11.29.일",
       "visited_utc": 1795932496,
       "tags": [],
@@ -523,19 +523,19 @@
       "author": "샌디75",
       "author_id": null,
       "visit_count": 1,
-      "view_count": 29,
-      "origin_type": "Receipt",
+      "view_count": 35,
+      "origin_type": "영수증",
       "visited": "11.29.일",
       "visited_at": "2026-11-29T05:56:19Z",
       "created": "11.29.일",
       "voted_keywords": [
-        "good coffee"
+        "커피가 맛있어요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfODcg/MDAxNzk1OTMyODUzMDI5.87Iy7WKxWP6oqaccZG7baV0r9wdG3KcyvtfWcrmFsHYg.n9oMywRhTcGlBRsZIYIatwiNKM9aQUL4OBRwvAWsSwsg.JPEG/4C3C47BA-C3B5-4794-92D9-B7A80F1B2946.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "NU1ZbzdIdjNhWEtjS1hPOHh4NHZNRlpsU0JKYVVLOThXeHVHbW50T1d3N2JRQS96VVN3cFlFR0srTXBQM2JhY0xVSjc5ZHZsOFluNGxHbFh6UU1OVEFyNEsxSFNXSlNtRW1hOUhPQXRheTRLajlVcDVhbFV6UkdkcmRmVXAwa0RnY3FBUStoZWRqYy96ZlBTcXNNcC9YQVlmSHR6SHZBPQ==",
+      "cursor": "TDN6VG5xVWkyV2IyUDlTRHRoUkEzVnd5VWkzWTdMcWZwQ0pnRmJiY3dnbDZCSXhNVDFkUmI2aE50ejBob1FvaU00R0t1dEpjVGlkSVRIWk52MUcya0VMbnZMRTF3SXNBS1ZnV0FpQ2t1Z3liSG1QZG9jZXptMTRnTDYxQVhuTjlpNTJwQTdiK1dVYWx4K25yTkxYVjRoNXpDdXEwUE0wPQ==",
       "created_text": "11.29.일",
       "visited_utc": 1795931779,
       "tags": [],
@@ -580,23 +580,23 @@
       "author": "파란나라59",
       "author_id": null,
       "visit_count": 1,
-      "view_count": 30,
-      "origin_type": "Payment",
+      "view_count": 36,
+      "origin_type": "결제내역",
       "visited": "11.29.일",
       "visited_at": "2026-11-29T04:26:36Z",
       "created": "11.29.일",
       "voted_keywords": [
-        "has special menu",
-        "good coffee",
-        "delicious dessert",
-        "delicious beverage",
-        "friendly staff"
+        "특별한 메뉴가 있어요",
+        "커피가 맛있어요",
+        "디저트가 맛있어요",
+        "음료가 맛있어요",
+        "친절해요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfMjIy/MDAxNzk1OTI3MTM2Njky.QMRYgbj2nikAzkQpFUmtfgGKyGen3bcaSBWWVOAH4nkg.sHohV95zP3JGuxFVI7_8S3AirxCQ-7FCK8lcArnm7-Eg.JPEG/1000052983.jpg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "SzUxVWNnVHhuM1pLSGZmdXZtTlFaNkNMYWhSVU9iN3VZZWlpVTFCMGd6VkYwRUxSNlduZjRGOFA2cXJHUnpwaklxTktvZ0FnanNLTG1zSHpTeHcwYWNISncyK3RMQjZQTjFCc2VEMEsveWVhUDVuVlVjNlUydk9Xc2YyajNLNVdVS3FCeHIrQnlxVU9OZTF6WDd3aUQ5UUdiczc3YmZVPQ==",
+      "cursor": "M2N6Rk1VNXZ2N2YrOEtXS1Z6bTRicEtqaHlNWmQxVVdvS0hSK3NQZFVBU2NMVWtzK2FvZmFIRWEyTDBlVGgvclFHZExuemtTL09hbUNCWkJneThQUnV2bmJISG1wTGhTSWJzNGZPZXI3WCsxa1E0ZjBYZzRXdHltVngzY1puMHhkZXBoWUVyR1FBY3BPZHlGd2dNWCthK2lwOWNhK1dNPQ==",
       "created_text": "11.29.일",
       "visited_utc": 1795926396,
       "tags": [],
@@ -642,22 +642,22 @@
       "author_id": null,
       "visit_count": 1,
       "view_count": 50,
-      "origin_type": "Payment",
+      "origin_type": "결제내역",
       "visited": "11.29.일",
       "visited_at": "2026-11-29T02:20:14Z",
       "created": "11.29.일",
       "voted_keywords": [
-        "good coffee",
-        "delicious dessert",
-        "has special menu",
-        "nice decor",
-        "good place to take photos"
+        "커피가 맛있어요",
+        "디저트가 맛있어요",
+        "특별한 메뉴가 있어요",
+        "인테리어가 멋져요",
+        "사진이 잘 나와요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfMjU1/MDAxNzk1OTE5ODUxODg5.U21ceUBEoXYqYK96hr6xyD9xdXlWocmPoexJEppj-lwg.P0Ryb31mC7Yua66clmIH0w3VgGNLoZRFBcaZD8WqEj0g.JPEG/IMG_1313.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "R05nWFBlRytyNFlEZk56VnZOSG9jZEtZMHRDaVpibVcxVkE3TFJmNkhFWnZTZnM3WVBrdGJjamJwVHM3UE9WazhtaTRVc282SWNqYys1M1hVRFllR1JzeEp3eEtPUXlYUFFrZEtsWjB4bmhnaTRLdGVxam4remtBSy9GdW84aVNWeEtRdEluM0JGYXdzZnNkTExPaUcwVzdaTS9OVm1vPQ==",
+      "cursor": "RHh3UFdqRWxhYit3VHBvdHRJbHNRaTM0TGUvcnZoSkc1NzB5V3hJamt4aDh5dWJaSWRlcjJJeWh1WUdFaTJuaGhwT2xjRGlveXBGQUpHTy9NYktlYlJQdkFuUHlQQndDOElpa0VLdUNoOEQyZ3RtYmhPSW5VTG51cGNtWDBZbW9SQ3lCdTdDTnNDK3dNaWI0aVZQZTdDeFUvb3pSZ3c0PQ==",
       "created_text": "11.29.일",
       "visited_utc": 1795918814,
       "tags": [],
@@ -703,22 +703,22 @@
       "author_id": null,
       "visit_count": 1,
       "view_count": 52,
-      "origin_type": "Receipt",
+      "origin_type": "영수증",
       "visited": "11.29.일",
       "visited_at": "2026-11-29T01:22:52Z",
       "created": "11.29.일",
       "voted_keywords": [
-        "good coffee",
-        "nice decor",
-        "good place to talk",
-        "friendly staff",
-        "place is clean"
+        "커피가 맛있어요",
+        "인테리어가 멋져요",
+        "대화하기 좋아요",
+        "친절해요",
+        "매장이 청결해요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfNTQg/MDAxNzk1OTE4NjI1MjEy._lYkjigT8ynHDOS3FR2z92ltzgCa8z_brcQW24s4e_wg.eBaUoCnAPNRc3LxSSgcpPSfNCmDAwu4B2QaB-LdkxcAg.JPEG/323EC703-8B81-4C4D-A88B-214DB52C1F6F.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "UjBGOHE0Z0cza21QQzM1NnIwb200dGdoS1c1Zi8zNmZLTFNRSjMvQzhIaEZSN3pTUGFNblh1UW5OcFE4cVNuZ01KeFY5WjhEWk9aNjU1TW1MclZoeEJpMnV1dGdrcGZHOStFTldXN3ZEdkVGUWowdkx5b3NybjAxMWp4cFZrT21OMCtFU1A4ZEpVUk1CUldJZmt6eW9aY05ob1dHYzZnPQ==",
+      "cursor": "eTZLMXdwVFBZK01XTXZsWWFjYTZiOGZnZjNPR3hBVlJLSTllNGwvQWlZQ3FvNlJxM2oybzVJQWNIbVNSbU5VNTMwTDFBcXQzQ2hqdEhQVlpHWUhSeXZieVF4d3FFMU1wc3NFMGJBalNDL2d4TzhoT3pyZ2RVMW1ZTU0wODZPcW9wdTY3RWc4TUUvYXQzQmI2bWlwcGZWTHNPanl4T3VBPQ==",
       "created_text": "11.29.일",
       "visited_utc": 1795915372,
       "tags": [],
@@ -764,20 +764,20 @@
       "author_id": null,
       "visit_count": 2,
       "view_count": 56,
-      "origin_type": "Receipt",
+      "origin_type": "영수증",
       "visited": "11.29.일",
       "visited_at": "2026-11-29T00:54:40Z",
       "created": "11.29.일",
       "voted_keywords": [
-        "good coffee",
-        "delicious dessert"
+        "커피가 맛있어요",
+        "디저트가 맛있어요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfMjkx/MDAxNzk1OTE0MzkzMzIz.JMnvm5KVQ2bh5wiVbpvTy8KMd4oCJ8rLNejYacMA5UYg.0L0EvJ1cRInLEwRLaQJuyyNXT_d3C5SmdvCLRoxUmd8g.JPEG/028EAA1D-DBBE-4BB1-A222-09A7AA06F05A.jpeg?type=w1500_60_sharpen",
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjlfMjc3/MDAxNzk1OTE0MzkzNTMy.lzYkQ4KiT7qgS0LvqT6SL1gfOkhwbD3Ui_f4spkeTU0g.QYknle3e9j4D79v6mGBKEylYB1u-FVEq9slwM-sbUbcg.JPEG/8C7E7B6D-5DFA-4F65-823B-300436DC918B.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "aUZsMEY1bTNvRUNFdm5rdnU0ZE9LU2JwOCtGTklpeGZCdFM3aHhGbUJqd2hnUXgxdWVwNmZ0SEg2ZVVZcDNnZUNNTTJuQm9kVVFZalFyUzU2dXhnWVk1ZFVVbHBudHJtQnpxUnMwTmw3ZTZDOUhtR09qZ284c29HRzd0SEFZWU0wYXNuMGw4WkpRMHVsNStGZnU4TW5rVStEN2lnTUtJPQ==",
+      "cursor": "TGFtVWRpRVR3UW50SDdBazhrYmczcHhEQ2huQldiVXh6RWJwSGd0d0dXaWdqV3g0NHFOTWtGRTd1dFZqN1dIZFF3NjEva080dFdhSEo4UTZaU1F4ZXJ1NGRLTk9hcTEyQ3VHc01EYTg5aXBUUEJYWW9taUpLcnB6a3Exd1Q3RlZBZFkyQ0p4SkFuRDJoZXMrOUVRK1VSdElHamxXRnBZPQ==",
       "created_text": "11.29.일",
       "visited_utc": 1795913680,
       "tags": [],
@@ -827,19 +827,19 @@
       "author_id": null,
       "visit_count": 1,
       "view_count": 84,
-      "origin_type": "Receipt",
+      "origin_type": "영수증",
       "visited": "11.28.토",
       "visited_at": "2026-11-28T04:42:28Z",
       "created": "11.28.토",
       "voted_keywords": [
-        "good coffee",
-        "delicious dessert"
+        "커피가 맛있어요",
+        "디저트가 맛있어요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjhfMjEg/MDAxNzk1ODQyNjIxOTc1.juC7Ur-UIYsZXKVN3KFxTA7k9BvZDpgZq5KmYeW97pYg.p9BgxDgMUv4yMBErNe3d5SF-RbydDvtSIog8YKZyDUIg.JPEG/253817.jpg.jpg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "bnk2blBsM2x5aVVBWWJTTVNHUllpM2lsQmhNclYzYjgxVklVTlJJQTNDU2lhYk8zekpJVmk4bFBPdzl5a0pzTVg1Mk15bDNnMi9WaXNIUnNzUVZEUjlnYXloS0xoUTdzVUlSVmJqQ3ZIWEx2M3JTUVZuOCtFeGtaOUkyYzRMR21ZUExLbDVGK3dVb3pFUkpQTnVRRkdWNDA3SWtVbk93PQ==",
+      "cursor": "RUg5S0ZrRSt2K2Q0emVpSitqdEw3NmdxYmFMcDFaUlFodDgyeTd5NGZXb0tpQjlUMUh2VjVTOFZiVEN1UFJ6aERGZVJJdVlWa1A0QmZ1Z0ZHUVFXamt3UUdabkliWis5VWY2L2RscHArWTBOVXIxbno4MEVpeFAybU1OSDIzd0ZXTHJwMWMwcmhCTEVVTGlZYTNoUCs5aHMyZUhQc2NzPQ==",
       "created_text": "11.28.토",
       "visited_utc": 1795840948,
       "tags": [],
@@ -885,21 +885,21 @@
       "author_id": null,
       "visit_count": 2,
       "view_count": 101,
-      "origin_type": "Receipt",
+      "origin_type": "영수증",
       "visited": "11.28.토",
       "visited_at": "2026-11-28T03:17:04Z",
       "created": "11.28.토",
       "voted_keywords": [
-        "delicious dessert",
-        "good coffee",
-        "nice decor",
-        "good place to talk"
+        "디저트가 맛있어요",
+        "커피가 맛있어요",
+        "인테리어가 멋져요",
+        "대화하기 좋아요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjhfNyAg/MDAxNzk1ODM2MTUxMzgw.knLxLgdELKZcvHxPnQyn8u5oag_LzB32TIro2h7ORfAg.T6dQdyIFfkRA130Y6SZkiCYxREjLTMTzLPXXXB_U-ccg.JPEG/4AAA8826-F329-4E23-9B36-92700F6F2E5D.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "UVlSSUFyRHVYSzR2bkRUUHQwV2pPRVFUUm1CR0l3RHNGUlBUV2RENzJVSUdTazNUUW1kT3J1b2lmMisyeUxMNXBIRzROazNHNWRBdUJGb1FiWmQxZ2x6Q1hKZys0MjJyUElIa1YzQ1lVQmwvemcxVlc1aWdzT2dmdEs5cS82ZjVsTGZqS2pQa3h4cEJhdzRYT056cmQzSGx0WGJzNnNrPQ==",
+      "cursor": "TkMxdWc2TWFYZmNSNEZtcXNOMmtGYVdHK0VaT3pqY1ZJdFZMVFVVOUVCQlZ4YTdBZnhyNk1jSVJTZ3QzcldkUU5vWjlzUzMwekRtT3BhMjRuRTNMRGw0UTVTZE9nNDJTMWErZ21sZ2xpWFd0NlI3NWRkSUtteWhndDdDcXV1VVk2OTNzUzRFU08xK25BMXRwdFJ5MXRSNEtndEJpdndFPQ==",
       "created_text": "11.28.토",
       "visited_utc": 1795835824,
       "tags": [],
@@ -945,23 +945,23 @@
       "author_id": null,
       "visit_count": 1,
       "view_count": 106,
-      "origin_type": "Payment",
+      "origin_type": "결제내역",
       "visited": "11.28.토",
       "visited_at": "2026-11-28T00:47:53Z",
       "created": "11.28.토",
       "voted_keywords": [
-        "delicious dessert",
-        "good coffee",
-        "good selection of menus",
-        "nice decor",
-        "friendly staff"
+        "디저트가 맛있어요",
+        "커피가 맛있어요",
+        "메뉴 구성이 알차요",
+        "인테리어가 멋져요",
+        "친절해요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjhfNDkg/MDAxNzk1ODI3MTExOTA3.QOmu12Nk92Q4MBp0EozWxBVuHnDPtJdkSN_cdysJlyog.62BqKU6FPhP-Peu5qn5lPuL4qREK77TYfUkyoxEk91cg.JPEG/1795827099334.jpg?type=w1500_60_sharpen",
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjhfMTQ0/MDAxNzk1ODI3MTkxODU3.rd3mDk5BUhbcPlFtIFlkwxcxe2bF2AvkMLLUTscWPG8g.U_9ZxeXqrKk_FNLB7raVoh3sGoSgjL_s0dHL7Dd3gQUg.JPEG/1795827183735.jpg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "RWtSb0VmbHEzN20rN2IzZ2FHdHBJeUdpMGxmQnJ2NjFlcVBXc3k3ckZaMW5BUm5JQzBML3c3M1o2NzN2QVhHVnZHenBBNnJyRlZVUjIzMTdMUmo2UDVIY0xkbUxVUnJ5WFh6RmFUYkhVMldTSllEcFNLU1JkNDZFb0h0L1BuK1I4ZW0yazZic3hDZDJJQVN4THZWclgxdUQ0bFNkWFNRPQ==",
+      "cursor": "d0pnMGppakNsYmpjZ1ViRVRCL0U0WDJDMFRzakd2TFMxMjZPWUtwT1NuMWlmc0M0eTFaeXUxcm5waUJqaHpCN29RemxMRC9PYjNyU0F0bUZvek1zRUM0U2RYVW1IdDVIbm5PTnpxK2VFNU9kQ09tSUJJdUNoNXR2SGExNldQWFhuUzBZMmpxN0xBQlVQWkc0cjVNRCtxUitpWUJaUTJjPQ==",
       "created_text": "11.28.토",
       "visited_utc": 1795826873,
       "tags": [],
@@ -1011,20 +1011,20 @@
       "author_id": null,
       "visit_count": 1,
       "view_count": 4,
-      "origin_type": "Receipt",
+      "origin_type": "영수증",
       "visited": "11.27.금",
       "visited_at": "2026-11-27T05:52:09Z",
       "created": "11.27.금",
       "voted_keywords": [
-        "delicious dessert",
-        "good coffee",
-        "has special menu",
-        "good food",
-        "nice outdoor space"
+        "디저트가 맛있어요",
+        "커피가 맛있어요",
+        "특별한 메뉴가 있어요",
+        "음식이 맛있어요",
+        "야외공간이 멋져요"
       ],
       "images": [],
       "has_reply": true,
-      "cursor": "RlFxRkE0WmpRL2NBVzF6emYxQmk0N0NaR2ZCeGZVTFo5UmlWc3RMenJCU3pmZjQ4ZWZlTElYRnNUWVZEQXU3a201alhTRjJzb2dVa2RURGlHRURwTjhiWWdCbFRsZVpSbEJJNFVUdXhNNVNGMnBCWDE2M1owQ3Y2NmhkRExtekhNZ2w0bVlKMDRaMHhGVWUwbzNOcWJOVXJsbnhuMjlzPQ==",
+      "cursor": "MXR5MlpNSkNqMjFRUzd6ZlFxNkpnb1NyMHRsLzgrOGpqVHVvcytYbHg3UlZMc3FJd2ZNa0M4eUJrNTdGNFVMRm5PVGlDem1CK2pYUGdoSTF0MDVlMC96N3FRcy9sSGRVRjBMQkhVQWVuRHFMdXNBT1pMRTl5Y2lGWFJtNHJ3Vkxnc0FoZ0FiN3RhcCtWZEZaZzVTYmNRdkE5NkJlNTdFPQ==",
       "created_text": "11.27.금",
       "visited_utc": 1795758729,
       "tags": [],
@@ -1065,21 +1065,21 @@
       "author_id": null,
       "visit_count": 1,
       "view_count": 96,
-      "origin_type": "Payment",
+      "origin_type": "결제내역",
       "visited": "11.27.금",
       "visited_at": "2026-11-27T05:06:20Z",
       "created": "11.27.금",
       "voted_keywords": [
-        "good coffee",
-        "has special menu",
-        "nice decor",
-        "bathroom is clean"
+        "커피가 맛있어요",
+        "특별한 메뉴가 있어요",
+        "인테리어가 멋져요",
+        "화장실이 깨끗해요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjdfMjY2/MDAxNzk1NzU2MDcxNDEy.eCChtC97ffK_IWU4mWrTvbgBJTeUpfKiBJ4ZAygU4TQg.wefJN-rSShb65dcBWq2N0X5gZaxmpd7lz1pI8WklyUog.JPEG/image.jpg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "MXJlN1JWbVpxME5tY0hkeDJCWEpmSGRadHRhRGwzMnp1K1h6UW9GakpacktQNFM3Y3JSVnV6QVQ3L01ZQ1dRSVlPcGQrNm5FWWVmM1gzRzZheDVIdlpMbjE1Q2JIUjNCQjdrYlBBLytqZFFMZjNXV20xQWhzbVBubHRxTEV4bFc4V0dSb2pXVENFUmJLY01teGRUVVNxSWh6bjFLS2Y4PQ==",
+      "cursor": "U2NPZ2JCb3p6N0NubitCSlZGTUk0TXpDRSs4cTdFT1ZOdWlWZC9pc1FWK0s0R25wQTJ0MnU2a2VWSWlxTnUxUnBmMm1Dc1ZFNzJkZ3poZG8yVDhaTm9jR3VsK243WGpCQWtjTTdUTEJPeWxDNFNxTUFkdXJ3bWtlVkZUM0Q0a3pnaUMvVnc4bVl3UERTMEpBSEkzWEZ3dkZybER0SVAwPQ==",
       "created_text": "11.27.금",
       "visited_utc": 1795755980,
       "tags": [],
@@ -1125,18 +1125,18 @@
       "author_id": null,
       "visit_count": 2,
       "view_count": 96,
-      "origin_type": "Payment",
+      "origin_type": "결제내역",
       "visited": "11.27.금",
       "visited_at": "2026-11-27T04:38:26Z",
       "created": "11.27.금",
       "voted_keywords": [
-        "good coffee"
+        "커피가 맛있어요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjdfMjgy/MDAxNzk1NzU1MDcyMTAx.WFbH_eq0fiJrrX2_Hod4tYMf5gAS99bEIp61l0qnxcQg.hlcWaNCIbMVTrG8reyF5aWgfiGR_hKFe7wy_8YIrqTgg.JPEG/1795755037915.jpg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "T1ZIMXFLWkRqaTFtNmxCN1BZODNvNG92L1lYMGxzOU1SY2FqNDd1SjZ1dVAzSmlSc2lVaVcxMGlLdlNEaE9rUnlkYnF6aVFmSGhIc3JZM1NYWHhXSm56NVB0TFl2VFhxTHgrcHQzcWUyS2JGdGw5cUVWRXVzZldjZ2YySTc4cW84VW5EV0VvamVodFBNRldKSnQ5WU9pa29FUWtiT1ZBPQ==",
+      "cursor": "a0t5S1ZwVEtXR200dFhaQjVkaGx6S0tCVTYyRm9tMC9FRkRoSXFmWHZCa1NYSEIyU2lmNXJVeHZRNlFzcll4VWFKOVpLQUNJai92dTJ2eU1XNFN2QWorZ0RBOVorZmJlVFBHQ3UvWDVGMmpCSWxLNnZUUEVQeWpjTCtSdi9BZ2VnbC9KQ210U2NwNUhMbFQyZHdRQjNsNXZ3L2tmMThRPQ==",
       "created_text": "11.27.금",
       "visited_utc": 1795754306,
       "tags": [],
@@ -1182,22 +1182,22 @@
       "author_id": null,
       "visit_count": 5,
       "view_count": 98,
-      "origin_type": "Receipt",
+      "origin_type": "영수증",
       "visited": "11.27.금",
       "visited_at": "2026-11-27T03:31:59Z",
       "created": "11.27.금",
       "voted_keywords": [
-        "delicious dessert",
-        "has special menu",
-        "good bread/pastry",
-        "good place to talk",
-        "nice decor"
+        "디저트가 맛있어요",
+        "특별한 메뉴가 있어요",
+        "빵이 맛있어요",
+        "대화하기 좋아요",
+        "인테리어가 멋져요"
       ],
       "images": [
         "https://pup-review-phinf.pstatic.net/MjAyNjExMjdfMTAw/MDAxNzk1NzUwMzk2OTU0.8NljfDeJEN1GicsIxffRvtSjTQfnYwKQdvV1dHZB4lUg.SGSHOff5h2Ra1ZOVGKunKu6gMY0xGSSI0rylPKpJGOMg.JPEG/97F8E862-6E27-49BE-ADC0-83C5C6D7D312.jpeg?type=w1500_60_sharpen"
       ],
       "has_reply": true,
-      "cursor": "MzREdDR2MFhlTDJIbzN4NmZSQ1dnc2dLZ3pjRFpCNytLaURtem96dWdacDR4LzJKRi9BaWM1QVJVemF6OGJRUzBCMWpXTi9FK2tBc1NoU0U3a3QwL1JRcldlelZQTFcyeUkwUWZZcGxSc0V2Y2lpZ2VXTHJyR0tJM0xRVjZueFl5bXZNTTYrU1VwUDlpeHBzem1qQWpEMVlLZGtHQkhJPQ==",
+      "cursor": "TzJwT3hCSlBheEhnQUt6RlJKanlCSmRsNkw5enNpODNMbC9LdXZIb0F3LzBzNEFDTGo0RWVXZFAyNXNNQVlvc0c3UDR5dkNjczBaVi9xWldwY3hKc0Z3eS9EcmdGZjYrKy9QQ1VqR1hPeGUzdW0yWThRZFNlNVJEUEgrNno2WnRuY2xFKzVTWFJkSFJkQVAvOFdCUWpxS1hHN0FNcFNjPQ==",
       "created_text": "11.27.금",
       "visited_utc": 1795750319,
       "tags": [],
@@ -1236,7 +1236,7 @@
       }
     }
   ],
-  "source_url": "https://pcmap-api.place.naver.com/graphql",
-  "next_cursor": "MzREdDR2MFhlTDJIbzN4NmZSQ1dnc2dLZ3pjRFpCNytLaURtem96dWdacDR4LzJKRi9BaWM1QVJVemF6OGJRUzBCMWpXTi9FK2tBc1NoU0U3a3QwL1JRcldlelZQTFcyeUkwUWZZcGxSc0V2Y2lpZ2VXTHJyR0tJM0xRVjZueFl5bXZNTTYrU1VwUDlpeHBzem1qQWpEMVlLZGtHQkhJPQ==",
+  "source_url": "https://m.place.naver.com/place/1095485680/review/visitor",
+  "next_cursor": "TzJwT3hCSlBheEhnQUt6RlJKanlCSmRsNkw5enNpODNMbC9LdXZIb0F3LzBzNEFDTGo0RWVXZFAyNXNNQVlvc0c3UDR5dkNjczBaVi9xWldwY3hKc0Z3eS9EcmdGZjYrKy9QQ1VqR1hPeGUzdW0yWThRZFNlNVJEUEgrNno2WnRuY2xFKzVTWFJkSFJkQVAvOFdCUWpxS1hHN0FNcFNjPQ==",
   "has_more": true
 }

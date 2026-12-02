@@ -12,7 +12,7 @@
 
 # Naver Scraper API
 
-Get Naver data as JSON with one HTTP request. The [Naver Scraper API](https://scrapebadger.com/naver-scraper?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) covers South Korea's main search portal: Naver Place (local business search, full place details and visitor reviews), Naver Shopping (bestseller rankings, trending keywords and DataLab keyword insight), and web, news and blog search with search-box suggestions. This repo has a runnable Python, Node.js and cURL example for the Place and Shopping endpoints and the real response each one returned. Queries are typically in Korean.
+Get Naver data as JSON with one HTTP request. The [Naver Scraper API](https://scrapebadger.com/naver-scraper?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) covers South Korea's main search portal: Naver Place (local business search, full place details and visitor reviews), Naver Shopping (bestseller rankings, trending keywords and DataLab keyword insight), and web, news and blog search with search-box suggestions. This repo has a runnable Python, Node.js and cURL example for the main search, Place and Shopping endpoints and the real response each one returned. Queries are typically in Korean.
 
 ## What does a Naver scraper do?
 
@@ -24,6 +24,10 @@ A Naver scraper collects public data from Naver, South Korea's most used search 
 - [Endpoints](#endpoints)
 - [Common parameters](#common-parameters)
 - [Examples by endpoint](#examples-by-endpoint)
+  - [Search Naver](#search-naver)
+  - [Search Naver News](#search-naver-news)
+  - [Search Naver blogs](#search-naver-blogs)
+  - [Get search suggestions](#get-search-suggestions)
   - [Get place details](#get-place-details)
   - [Get place reviews](#get-place-reviews)
   - [Search Naver Place](#search-naver-place)
@@ -50,13 +54,14 @@ A Naver scraper collects public data from Naver, South Korea's most used search 
    export SCRAPEBADGER_API_KEY="your_api_key"
    ```
 
-3. Make your first request: get place details.
+3. Make your first request: search Naver.
 
 **cURL**
 
 ```bash
-curl -sS --max-time 180 -G "https://scrapebadger.com/v1/naver/place/1095485680" \
-  -H "X-API-Key: $SCRAPEBADGER_API_KEY"
+curl -sS --max-time 120 -G "https://scrapebadger.com/v1/naver/search" \
+  -H "X-API-Key: $SCRAPEBADGER_API_KEY" \
+  --data-urlencode 'query=아이폰 17 프로'
 ```
 
 **Python** (`pip install requests`)
@@ -69,12 +74,13 @@ import requests
 
 API_KEY = os.environ["SCRAPEBADGER_API_KEY"]
 
-place_id = "1095485680"
-
 response = requests.get(
-    f"https://scrapebadger.com/v1/naver/place/{place_id}",
+    "https://scrapebadger.com/v1/naver/search",
     headers={"X-API-Key": API_KEY},
-    timeout=180,
+    params={
+        "query": "아이폰 17 프로",
+    },
+    timeout=120,
 )
 response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
@@ -83,11 +89,13 @@ print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 **Node.js** (18+, no dependencies)
 
 ```javascript
-const placeId = '1095485680';
+const params = new URLSearchParams({
+  query: '아이폰 17 프로',
+});
 
-const response = await fetch(`https://scrapebadger.com/v1/naver/place/${encodeURIComponent(placeId)}`, {
+const response = await fetch(`https://scrapebadger.com/v1/naver/search?${params}`, {
   headers: { 'X-API-Key': process.env.SCRAPEBADGER_API_KEY },
-  signal: AbortSignal.timeout(180000),
+  signal: AbortSignal.timeout(120000),
 });
 if (!response.ok) {
   throw new Error(`HTTP ${response.status}: ${await response.text()}`);
@@ -103,9 +111,9 @@ Base URL: `https://scrapebadger.com`. Authenticate with the `X-API-Key` header. 
 
 | Endpoint | What it returns | Credits per request | Docs |
 |---|---|---|---|
-| `GET /v1/naver/search` | Naver web search | 8 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/search?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
-| `GET /v1/naver/news` | Naver news search | 8 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/news?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
-| `GET /v1/naver/blog` | Naver blog search | 8 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/blog?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
+| `GET /v1/naver/search` | [Naver web search](#search-naver) | 8 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/search?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
+| `GET /v1/naver/news` | [Naver news search](#search-naver-news) | 8 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/news?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
+| `GET /v1/naver/blog` | [Naver blog search](#search-naver-blogs) | 8 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/blog?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
 | `GET /v1/naver/local` | [Naver Place/Local search](#search-naver-place) | 8 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/local?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
 | `GET /v1/naver/place/{place_id}` | [Naver place detail](#get-place-details) | 11 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/place?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
 | `GET /v1/naver/place/{place_id}/reviews` | [Naver place visitor reviews](#get-place-reviews) | 8 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/place-reviews?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
@@ -113,7 +121,7 @@ Base URL: `https://scrapebadger.com`. Authenticate with the `X-API-Key` header. 
 | `GET /v1/naver/shopping/insight` | [Naver DataLab shopping keyword insight](#get-datalab-keyword-insight) | 8 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/shopping-insight?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
 | `GET /v1/naver/shopping/categories` | [Naver Shopping category reference](#list-shopping-categories) | Free | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/shopping-categories?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
 | `GET /v1/naver/shopping/keywords` | [Naver Shopping trending keyword rankings](#get-trending-shopping-keywords) | 8 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/shopping-keywords?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
-| `GET /v1/naver/autocomplete` | Search suggestions | 2 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/autocomplete?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
+| `GET /v1/naver/autocomplete` | [Search suggestions](#get-search-suggestions) | 2 | [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/autocomplete?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper) |
 
 ## Common parameters
 
@@ -126,6 +134,137 @@ Base URL: `https://scrapebadger.com`. Authenticate with the `X-API-Key` header. 
 ## Examples by endpoint
 
 Each example prints the JSON response. The Python versions are below; Node.js and cURL versions are linked under each one.
+
+### Search Naver
+
+Naver integrated SERP — organic results plus the inline Place pack.
+
+`GET /v1/naver/search` · Credits: 8 · [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/search?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper)
+
+| Parameter | Required | Type | Default | Description |
+|---|---|---|---|---|
+| `query` | Yes | string |  | The search query, usually in Korean, e.g. `제주도 맛집` |
+| `page` |  | integer | `1` | Results page |
+
+```python
+import json
+import os
+
+import requests
+
+API_KEY = os.environ["SCRAPEBADGER_API_KEY"]
+
+response = requests.get(
+    "https://scrapebadger.com/v1/naver/search",
+    headers={"X-API-Key": API_KEY},
+    params={
+        "query": "아이폰 17 프로",
+    },
+    timeout=120,
+)
+response.raise_for_status()
+print(json.dumps(response.json(), indent=2, ensure_ascii=False))
+```
+
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (7 KB)
+
+### Search Naver News
+
+Naver news vertical — publisher, age string and real article URLs.
+
+`GET /v1/naver/news` · Credits: 8 · [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/news?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper)
+
+| Parameter | Required | Type | Default | Description |
+|---|---|---|---|---|
+| `query` | Yes | string |  | The search query, usually in Korean, e.g. `제주도 맛집` |
+| `page` |  | integer | `1` | Results page |
+
+```python
+import json
+import os
+
+import requests
+
+API_KEY = os.environ["SCRAPEBADGER_API_KEY"]
+
+response = requests.get(
+    "https://scrapebadger.com/v1/naver/news",
+    headers={"X-API-Key": API_KEY},
+    params={
+        "query": "삼성전자",
+    },
+    timeout=120,
+)
+response.raise_for_status()
+print(json.dumps(response.json(), indent=2, ensure_ascii=False))
+```
+
+[Node.js](examples/nodejs/news.mjs) · [cURL](examples/curl/news.sh) · [Output sample](output-samples/news.json) (9 KB)
+
+### Search Naver blogs
+
+Naver blog vertical — post title, blog name and real post URLs.
+
+`GET /v1/naver/blog` · Credits: 8 · [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/blog?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper)
+
+| Parameter | Required | Type | Default | Description |
+|---|---|---|---|---|
+| `query` | Yes | string |  | The search query, usually in Korean, e.g. `제주도 맛집` |
+| `page` |  | integer | `1` | Results page |
+
+```python
+import json
+import os
+
+import requests
+
+API_KEY = os.environ["SCRAPEBADGER_API_KEY"]
+
+response = requests.get(
+    "https://scrapebadger.com/v1/naver/blog",
+    headers={"X-API-Key": API_KEY},
+    params={
+        "query": "서울 카페 추천",
+    },
+    timeout=120,
+)
+response.raise_for_status()
+print(json.dumps(response.json(), indent=2, ensure_ascii=False))
+```
+
+[Node.js](examples/nodejs/blog.mjs) · [cURL](examples/curl/blog.sh) · [Output sample](output-samples/blog.json) (34 KB)
+
+### Get search suggestions
+
+Naver search-box suggestions.
+
+`GET /v1/naver/autocomplete` · Credits: 2 · [Docs](https://docs.scrapebadger.com/api-reference/endpoint/naver/autocomplete?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=naver-scraper)
+
+| Parameter | Required | Type | Default | Description |
+|---|---|---|---|---|
+| `query` | Yes | string |  | The search query, usually in Korean, e.g. `제주도 맛집` |
+
+```python
+import json
+import os
+
+import requests
+
+API_KEY = os.environ["SCRAPEBADGER_API_KEY"]
+
+response = requests.get(
+    "https://scrapebadger.com/v1/naver/autocomplete",
+    headers={"X-API-Key": API_KEY},
+    params={
+        "query": "아이폰",
+    },
+    timeout=120,
+)
+response.raise_for_status()
+print(json.dumps(response.json(), indent=2, ensure_ascii=False))
+```
+
+[Node.js](examples/nodejs/autocomplete.mjs) · [cURL](examples/curl/autocomplete.sh) · [Output sample](output-samples/autocomplete.json) (1 KB)
 
 ### Get place details
 
@@ -187,7 +326,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/place-reviews.mjs) · [cURL](examples/curl/place-reviews.sh) · [Output sample](output-samples/place-reviews.json) (54 KB)
+[Node.js](examples/nodejs/place-reviews.mjs) · [cURL](examples/curl/place-reviews.sh) · [Output sample](output-samples/place-reviews.json) (55 KB)
 
 ### Search Naver Place
 
@@ -219,7 +358,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/local.mjs) · [cURL](examples/curl/local.sh) · [Output sample](output-samples/local.json) (6 KB)
+[Node.js](examples/nodejs/local.mjs) · [cURL](examples/curl/local.sh) · [Output sample](output-samples/local.json) (15 KB)
 
 ### Get Naver Shopping bestsellers
 
@@ -255,7 +394,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/shopping-bestsellers.mjs) · [cURL](examples/curl/shopping-bestsellers.sh) · [Output sample](output-samples/shopping-bestsellers.json) (62 KB)
+[Node.js](examples/nodejs/shopping-bestsellers.mjs) · [cURL](examples/curl/shopping-bestsellers.sh) · [Output sample](output-samples/shopping-bestsellers.json) (65 KB)
 
 ### Get trending shopping keywords
 
@@ -359,43 +498,10 @@ print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 
 ## Example output
 
-A real response from `GET /v1/naver/place/{place_id}`, trimmed to the first items of each list. The full response is in [`output-samples/place.json`](output-samples/place.json).
+A real response from `GET /v1/naver/search`, trimmed to the first items of each list. The full response is in [`output-samples/search.json`](output-samples/search.json).
 
 ```json
-{
-  "place_id": "1095485680",
-  "name": "크래킹커피 판교백현점",
-  "category": "브런치카페",
-  "address": "경기 성남시 분당구 백현동 583-2",
-  "road_address": "경기 성남시 분당구 판교역로2번길 10 1층, 지층",
-  "phone": "0507-1313-8699",
-  "rating": 4.86,
-  "review_count": 3879,
-  "blog_cafe_review_count": 913,
-  "latitude": 37.3843013,
-  "longitude": 127.1127582,
-  "menus": [
-    {
-      "name": "메리 초코",
-      "price": "6,500원",
-      "description": "진한 초콜릿과 크리스마스 마시멜로로 겨울을 감싸주는 특별한 메리 초코",
-      "image_url": "https://ldb-phinf.pstatic.net/20261111_200/17943813625192b7hR_JPEG/IMG_9449.jpg"
-    },
-    {
-      "name": "초코 베리 토스트",
-      "price": "15,000원",
-      "description": "부드러운 초코 커스터드에 라즈베리&딸기잼, 그리고 잘 익은 딸기와 초콜릿청크까지!",
-      "image_url": "https://ldb-phinf.pstatic.net/20261125_231/1795587985107ycwBl_JPEG/062437FA-DB10-4E7D-AE68-7AEEDA79D90D.jpg"
-    }
-  ],
-  "conveniences": [
-    "남/녀 화장실 구분",
-    "유아의자"
-  ],
-  "micro_reviews": [
-    "달콤하고 녹진한 프렌치토스트의 정석"
-  ]
-}
+{}
 ```
 
 ## Use it with AI agents (MCP)

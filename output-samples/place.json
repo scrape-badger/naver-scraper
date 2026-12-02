@@ -12,7 +12,7 @@
   "rating": 4.86,
   "review_count": 3879,
   "is_open": null,
-  "open_status_text": "영업 전",
+  "open_status_text": "영업 중",
   "description": null,
   "menus": [
     {
@@ -232,9 +232,9 @@
   ],
   "hours": [
     {
-      "status": "영업 전",
-      "description": "09:00에 영업 시작",
-      "blind_description": "9시 0분에 영업 시작",
+      "status": "영업 중",
+      "description": "18:00에 영업 종료",
+      "blind_description": "18시 0분에 영업 종료",
       "days": [
         {
           "day": "수",
